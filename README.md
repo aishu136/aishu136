@@ -1,24 +1,20 @@
 <!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=220&section=header&text=Aishwarya%20S%20R&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20Full%20Stack%20%E2%80%A2%20GenAI&descAlignY=60&descSize=18&stroke=ffffff&strokeWidth=1" alt="Aishwarya S R" />
-</p>
+<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="360" alt="Coding animation" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=700&lines=4%2B+years+building+Java+full+stack+applications;Spring+Boot+%E2%80%A2+Quarkus+%E2%80%A2+React+%E2%80%A2+Angular+%E2%80%A2+AWS;Event-driven+systems+with+Kafka+%26+Flink;GenAI%3A+RAG+%E2%80%A2+LangGraph+agents+%E2%80%A2+MCP+servers;Open+to+remote+Full+Stack+%2B+AI+roles+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+# Hi 👋, I'm Aishwarya S R
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aishwarya-sr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aishwarya.sura.ravi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <!-- TODO: replace RESUME_LINK with a public Google Drive / PDF link to your resume -->
-  <a href="RESUME_LINK"><img src="https://img.shields.io/badge/Resume-2CB67D?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/📍_Bangalore,_India-1C1C1C?style=for-the-badge" />
-</p>
+### Software Engineer • Java Full Stack • GenAI
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-2CB67D?style=flat-square" />
-  <img src="https://img.shields.io/badge/Work-Remote_%7C_Hybrid-7F5AF0?style=flat-square" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=7F5AF0&vCenter=true&width=460&lines=4%2B+years+in+Java+full+stack+development;Spring+Boot+%E2%80%A2+Quarkus+%E2%80%A2+React+%E2%80%A2+Angular;Kafka+%26+Flink+event-driven+systems;RAG+%E2%80%A2+LangGraph+agents+%E2%80%A2+MCP+servers;Open+to+remote+Full+Stack+%2B+AI+roles+%F0%9F%9A%80" alt="Typing SVG" />
+
+<a href="https://www.linkedin.com/in/aishwarya-sr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:aishwarya.sura.ravi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<!-- TODO: replace RESUME_LINK with a public link to your resume PDF -->
+<a href="RESUME_LINK"><img src="https://img.shields.io/badge/Resume-2CB67D?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+
+<img src="https://img.shields.io/badge/📍_Bangalore,_India-1C1C1C?style=flat-square" /> <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-2CB67D?style=flat-square" /> <img src="https://img.shields.io/badge/Work-Remote_%7C_Hybrid-7F5AF0?style=flat-square" />
+
+<br clear="right"/>
 
 ---
 
@@ -108,8 +104,4 @@ I'm actively looking for **Java Full Stack / Backend + AI** roles. If you're hir
 <p align="center">
   <a href="https://www.linkedin.com/in/aishwarya-sr/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:aishwarya.sura.ravi@gmail.com"><img src="https://img.shields.io/badge/aishwarya.sura.ravi@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="footer" />
 </p>
