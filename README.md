@@ -26,35 +26,11 @@
 
 I'm a **Software Engineer at Softtek** with **4+ years** of experience building backend services, integrations and full-stack web apps in **Java / Spring Boot** on **AWS**. I like owning a system end to end — from API design and data sync to deployment — and I'm now bringing **Generative AI** (RAG, agents, MCP) into real products.
 
-- 🏢 **Currently:** Software Engineer @ **Softtek** — building integration systems on AWS
+- 🏢 **Currently:** Software Engineer @ **Softtek**
 - 🎯 **Looking for:** Java Full Stack / Backend roles with an **AI / agentic** flavour (remote-friendly)
 - 🌱 **Learning:** Vert.x, LangGraph multi-agent workflows, production RAG
-- 💬 **Ask me about:** Spring Boot, Quarkus, Kafka, Shopify integrations, RAG
+- 💬 **Ask me about:** Spring Boot, Quarkus, Kafka, AWS, RAG
 - ⚡ **Pronouns:** she/her
-
----
-
-## 🚀 Featured Work
-
-### 🛒 Shopify ⇄ AWS Integration Platform *(Professional, built end to end)*
-> Client reports directly from Shopify, so their backend data has to land there accurately and on time.
-
-- Designed and built the **entire integration system** that syncs a backend system with **Shopify**
-- Syncs **products, orders (incl. shipment tracking IDs), returns and inventory**
-- Built on **Java / Spring Boot + AWS**, with reliable, repeatable sync jobs
-<!-- TODO: add 1–2 real numbers, e.g. "~X orders/day synced", "cut manual updates by Y%", "N AWS services used (Lambda, SQS, ...)" -->
-
-**Stack:** `Java` `Spring Boot` `AWS` `Shopify Admin API` `REST`
-
-<!-- ============ Add your best public repos here (pin them on your profile too) ============
-### 🚚 Live Delivery Tracker
-Real-time delivery tracking built with Vert.x — [repo link]
-**Stack:** `Java` `Vert.x` ...
-
-### 🤖 <Your GenAI project>
-RAG / LangGraph agent that ... — [repo link] • [demo link]
-**Stack:** `Python` `LangChain` `LangGraph` ...
-========================================================================================= -->
 
 ---
 
