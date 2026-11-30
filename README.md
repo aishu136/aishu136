@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Aishwarya%20S%20R&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Java%20Full%20Stack%20%E2%80%A2%20GenAI&descAlignY=58&descSize=18" alt="Aishwarya S R" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=220&section=header&text=Aishwarya%20S%20R&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Java%20Full%20Stack%20%E2%80%A2%20GenAI&descAlignY=60&descSize=18&stroke=ffffff&strokeWidth=1" alt="Aishwarya S R" />
 </p>
 
 <p align="center">
@@ -111,5 +111,5 @@ I'm actively looking for **Java Full Stack / Backend + AI** roles. If you're hir
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="footer" />
 </p>
