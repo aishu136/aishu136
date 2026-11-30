@@ -1,7 +1,8 @@
 <!-- ===================== HEADER ===================== -->
 <img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="360" alt="Coding animation" />
 
-# Hi 👋, I'm Aishwarya S R
+# Hi, I'm Aishwarya S R 
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 
 ### Software Engineer • Java Full Stack • GenAI
 
