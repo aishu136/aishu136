@@ -5,7 +5,7 @@
 
 ### Software Engineer • Java Full Stack • GenAI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=FF0000&vCenter=true&width=460&lines=4%2B+Years+in+Java+Full+Stack+Development;Spring+Boot+%E2%80%A2+Quarkus+%E2%80%A2+React+%E2%80%A2+Angular;Kafka+%26+Flink+Event-Driven+Systems;AWS+Cloud+%E2%80%A2+Claude+API" alt="4+ years of Java Full Stack Development experience. Technologies: Java, Spring Boot, Quarkus, React, Angular, Kafka, Apache Flink, AWS Cloud, Claude API, and event-driven architecture." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=FF0000&vCenter=true&width=460&lines=4%2B+Years+in+Java+Full+Stack+Development;Spring+Boot+%E2%80%A2+Quarkus+%E2%80%A2+React+%E2%80%A2+Angular;Kafka+%26+Flink+Event-Driven+Systems;AWS+Cloud;Claude+API" alt="4+ years of Java Full Stack Development experience. Technologies: Java, Spring Boot, Quarkus, React, Angular, Kafka, Apache Flink, AWS Cloud, Claude API, and event-driven architecture." />
 
 <a href="https://www.linkedin.com/in/aishwarya-sr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:aishwarya.sura.ravi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
